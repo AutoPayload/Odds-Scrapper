@@ -1,0 +1,31 @@
+# ── Browser automation ───────────────────────────────────────────────────────
+# nodriver: CDP-native Chrome driver, 28/31 anti-bot pass rate, 0 blocked (2026 benchmark)
+# It drives Chrome directly via its DevTools WebSocket — no Playwright middleware,
+# no CDP handshake fingerprint. Successor to undetected-chromedriver.
+nodriver>=0.38
+
+# playwright-stealth: JS-layer hardening (webdriver flag, WebGL, canvas spoof)
+playwright-stealth==1.0.6
+
+# ── HTTP client with Chrome TLS impersonation ─────────────────────────────
+# curl_cffi reproduces Chrome's exact JA3/JA4 TLS fingerprint + HTTP/2 frame
+# sequence. Fixes "Error 222" from Virtualsoft API (was rejecting Python TLS).
+curl-cffi>=0.7.0
+
+# Legacy fast HTTP (kept for non-fingerprint-sensitive calls)
+httpx[http2]==0.28.1
+
+# Parsing / data
+selectolax==0.3.27          # very fast HTML parser (fallback DOM scraping)
+pydantic==2.8.2             # typed models for odds records (pre-built wheels)
+python-dotenv==1.0.1        # load .env config
+
+# Anti-detection helpers
+fake-useragent==2.0.3       # rotating realistic user agents
+
+# Storage / export
+pandas==2.2.0               # CSV / parquet export & dataframes
+
+# Logging / retries
+tenacity==9.0.0             # robust retry with backoff
+loguru==0.7.3               # nice structured logging

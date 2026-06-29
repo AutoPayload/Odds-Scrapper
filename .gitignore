@@ -1,0 +1,22 @@
+.env
+proxies.txt
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Scraped session artifacts (contain auth tokens / cookies — never commit)
+doradobet_scraper/data/altenar_cookies.json
+doradobet_scraper/data/altenar_requests.json
+doradobet_scraper/data/auth_headers.json
+doradobet_scraper/data/nodriver_profile/
+doradobet_scraper/data/login_inspect_profile/
+
+# Captured API response dumps (large, regenerated on each run)
+doradobet_scraper/data/*.json
+doradobet_scraper/data/*.html
+
+# Outputs and logs
+doradobet_scraper/output/
+*.db
+*.log

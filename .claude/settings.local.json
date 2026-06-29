@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:doradobet.com)",
+      "WebSearch",
+      "Bash(python -m py_compile doradobet_scraper/*.py doradobet_scraper/core/*.py)",
+      "mcp__visualize__read_me",
+      "mcp__visualize__show_widget",
+      "PowerShell(py --list 2>&1)",
+      "PowerShell(python --version 2>&1)"
+    ]
+  }
+}
